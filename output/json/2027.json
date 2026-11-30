@@ -22,7 +22,7 @@
     "guide": "2027",
     "section": "Social contributions",
     "title": "Public health insurance",
-    "text": "On January 1 2027, your public health insurance and long-term care insurance might get more expensive: If you earn more than € 76,500 per year Your health insurance gets more expensive. It still costs 7.3% of your salary, but the maximum cost increases from € 471 to € 512 per month. Your long-term care insurance gets more expensive. The maximum cost increases from € 140 to € 172 per month. Your health insurance gets more expensive. It still costs 7.3% of your salary, but the maximum cost increases from € 471 to € 512 per month. Your long-term care insurance gets more expensive. The maximum cost increases from € 140 to € 172 per month. If you are a student On April 1, the cost of your health insurance and long-term care insurance will increase from € 140 to € 155 per month. If you are over 23 years old, and you have no children Your long-term care insurance gets more expensive. It increases from 2.4% to 2.7% of your salary. Your long-term care insurance gets more expensive. It increases from 2.4% to 2.7% of your salary. Your insurer might also increase your Zusatzbeitrag. This will make your health insurance more expensive. You can switch to another public health insurer, or switch to private health insurance. Health insurance calculator",
+    "text": "On January 1 2027, your public health insurance and long-term care insurance might get more expensive: If you earn more than € 76,500 per year Your health insurance gets more expensive. It still costs 7.3% of your salary, but the maximum cost increases from € 471 to € 512 per month. Your long-term care insurance gets more expensive. The maximum cost increases from € 140 to € 172 per month. Your health insurance gets more expensive. It still costs 7.3% of your salary, but the maximum cost increases from € 471 to € 512 per month. Your long-term care insurance gets more expensive. The maximum cost increases from € 140 to € 172 per month. If you are a student On April 1, the cost of your health insurance and long-term care insurance will increase from € 140 to € 155 per month. The cost will increase again on October 1. If you are over 23 years old, and you have no children Your long-term care insurance gets more expensive. It increases from 2.4% to 2.7% of your salary. Your long-term care insurance gets more expensive. It increases from 2.4% to 2.7% of your salary. Your insurer might also increase your Zusatzbeitrag. This will make your health insurance more expensive. You can switch to another public health insurer, or switch to private health insurance. Health insurance calculator",
     "anchor": "public-health-insurance",
     "images": []
   },
@@ -87,6 +87,24 @@
     "title": "Minijobs",
     "text": "On January 1 2027, the maximum minijob income increases to € 633 per month. In 2026, it was € 603 per month.",
     "anchor": "minijobs",
+    "images": []
+  },
+  {
+    "id": "ac3cac00c7",
+    "guide": "2027",
+    "section": "Immigration",
+    "title": "Blue Card minimum income",
+    "text": "On January 1 2027, the minimum income for a Blue Card increases to € 53,100 per year. In 2026, it was € 50,700 per year. For jobs in the list of shortage occupations, the minimum income is € 48,108.60 per year. In 2026, it was € 45,934.20.",
+    "anchor": "blue-card-minimum-income",
+    "images": []
+  },
+  {
+    "id": "62db080f8a",
+    "guide": "2027",
+    "section": "Immigration",
+    "title": "Blocked account requirements",
+    "text": "On April 1 2027, you must put € 12,900 per year in a Sperrkonto for your visa application. In 2026, it was € 11,904. There are other proofs of financial resources; a Sperrkonto is not the only option. On October 1 2027, the amount increases again. You must put € 13,284 per year in your Sperrkonto.",
+    "anchor": "blocked-account-requirements",
     "images": []
   },
   {
